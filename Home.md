@@ -1,4 +1,4 @@
-# Welcme to the Nalu wiki!
+# Welcome to the Nalu wiki!
 
 Inside the wiki you will find a lot of useful informations about Nalu.
 
